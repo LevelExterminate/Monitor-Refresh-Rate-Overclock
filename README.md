@@ -10,4 +10,4 @@
 </div>
 
 Custom resolution and monitor refresh rate overclocker via EDID patching
-          
+           
